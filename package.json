@@ -15,7 +15,7 @@
     "a11y:config": "tsx scripts/a11y-config.ts"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/sitemap": "^3.7.7",
     "accessible-astro-components": "^5.9.0",
     "astro": "^7.4.12",
     "color2k": "^2.2.0",
@@ -23,9 +23,9 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@octokit/graphql": "^9.0.5",
+    "@octokit/graphql": "^9.0.6",
     "@octokit/graphql-schema": "^16.0.0",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
